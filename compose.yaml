@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: kanghyunku/my-nginx:v2
+    image: kanghyunku/my-nginx:v1
     container_name: web
     ports:
       - "8080:80"
