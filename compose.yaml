@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kanghyunku/my-nginx:v2
+    container_name: web
+    ports:
+      - "8080:80"
+    volumes:
+      - /tmp/web-test/conf.d:/etc/nginx/conf.d:ro
+      - /tmp/web-test/logs:/var/log/nginx
+    restart: unless-stopped
